@@ -18,7 +18,7 @@ import './styles.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const TARGET_DATE = new Date('2026-06-28T00:00:00+05:30');
+const TARGET_DATE = new Date('2026-06-28T08:00:00+05:30');
 const SILENT_VOICE_PLACEHOLDER = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 
 const galleryImages = [
